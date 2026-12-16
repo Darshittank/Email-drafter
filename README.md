@@ -1,8 +1,5 @@
 # ✉️ Email Drafter
 
-**Author:** Darshit Tank  
-**Live App:** [https://email-drafter-50lr.onrender.com](https://email-drafter-50lr.onrender.com)
-
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-111111?style=for-the-badge&logo=render&logoColor=white)](https://email-drafter-50lr.onrender.com)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
@@ -11,7 +8,18 @@
 
 Email Drafter is a full-screen, auto-rotating **3D carousel** of ready-to-send email drafts. Select any template, preview the polished message, and copy the entire draft to your clipboard in one click — no sign-up, no setup, no external packages.
 
+**🔗 Live App:** [https://email-drafter-50lr.onrender.com](https://email-drafter-50lr.onrender.com)
+
 > **Note:** Hosted on Render's free tier. If the app has been idle for 15+ minutes, the first visit may take up to 60 seconds to wake up. Subsequent visits load instantly.
+
+---
+
+## 👨‍💻 Author & Maintainer
+
+**Darshit Tank** — Design, development, and deployment
+
+- **Live App:** [https://email-drafter-50lr.onrender.com](https://email-drafter-50lr.onrender.com)
+- **GitHub:** [@Darshittank](https://github.com/Darshittank)
 
 ---
 
