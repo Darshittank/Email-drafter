@@ -1,1 +1,3 @@
-# standard library only
+# Email Drafter — by Darshit Tank
+# Live App: https://email-drafter-50lr.onrender.com
+# Standard library only — no external packages required
