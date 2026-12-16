@@ -19,3 +19,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+### Exact placement
+If you only want to add that block to your existing README, paste this directly under the intro section:
+
+```markdown
+## 👨‍💻 Author & Maintainer
+
+**Darshit Tank** — Design, development, and deployment
+
+- **Live App:** [https://email-drafter-50lr.onrender.com](https://email-drafter-50lr.onrender.com)
+- **GitHub:** [@Darshittank](https://github.com/Darshittank)
